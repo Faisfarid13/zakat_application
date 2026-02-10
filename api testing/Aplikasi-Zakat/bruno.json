@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "Aplikasi-Zakat",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}
